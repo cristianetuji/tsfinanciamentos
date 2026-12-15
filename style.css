@@ -30,13 +30,66 @@ HERO / CARROSSEL DE BANNERS -------------------------------------------------- *
 
 
 /* -------------------------------------------------- CARDS DE PRODUTOS (IMAGENS .JPEG NÍTIDAS) -------------------------------------------------- \*/ 
-.service-card.carros { background-image: linear-gradient(to right, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 65%), url('img/banner_carros.jpeg'); background-position: right center; background-repeat: no-repeat; background-size: cover; text-shadow: -1px -1px 0 #fff, 1px 1px 0 #fff, -1px 1px 0 #fff, 1px -1px 0 #fff; } 
-.service-card.motos { background-image: linear-gradient(to right, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 65%), url('img/banner_moto.jpeg'); background-position: right center; background-repeat: no-repeat; background-size: cover; text-shadow: -1px -1px 0 #fff, 1px 1px 0 #fff, -1px 1px 0 #fff, 1px -1px 0 #fff; } 
-.service-card.casas { background-image: linear-gradient(to right, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 65%), url('img/banner_casa.jpeg'); background-position: right center; background-repeat: no-repeat; background-size: cover; text-shadow: -1px -1px 0 #fff, 1px 1px 0 #fff, -1px 1px 0 #fff, 1px -1px 0 #fff; } 
-.service-card.vans { background-image: linear-gradient(to right, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 65%), url('img/banner_utilitarios.jpeg'); background-position: right center; background-repeat: no-repeat; background-size: cover; text-shadow: -1px -1px 0 #fff, 1px 1px 0 #fff, -1px 1px 0 #fff, 1px -1px 0 #fff; } 
-.service-card.cavalos { background-image: linear-gradient(to right, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 65%), url('img/banner_caminhao.jpeg'); background-position: right center; background-repeat: no-repeat; background-size: cover; text-shadow: -1px -1px 0 #fff, 1px 1px 0 #fff, -1px 1px 0 #fff, 1px -1px 0 #fff; } 
-.service-card.trucks { background-image: linear-gradient(to right, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 65%), url('img/banner_truck.jpeg'); background-position: right center; background-repeat: no-repeat; background-size: cover; text-shadow: -1px -1px 0 #fff, 1px 1px 0 #fff, -1px 1px 0 #fff, 1px -1px 0 #fff; }
+.service-card.carros {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img/banner_carros.jpeg');
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
 
+.service-card.motos {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img/banner_moto.jpeg');
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.service-card.casas {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img/banner_casa.jpeg');
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.service-card.vans {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img/banner_utilitarios.jpeg');
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.service-card.cavalos {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img/banner_caminhao.jpeg');
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.service-card.trucks {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img/banner_truck.jpeg');
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/*
+Para deixar a **letra branca** e a **imagem 50% mais escura** (trocando o véu branco por uma camada escura de `0.5`), cole o bloco abaixo no **final** do seu `style.css` (ou substitua o bloco antigo dos 6 cards de produtos):
+
+```css
+.products-box .service-card {
+  text-shadow: none;
+}
+
+.products-box .service-card h4,
+.products-box .service-card p {
+  color: #ffffff;
+}
+
+
+```
+
+
+*/
 .nav-container { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: center; position: relative; width: 100%; }
 
 .nav-links { display: flex; align-items: center; gap: 30px; list-style: none; margin: 0; padding: 0; transition: all 0.3s ease; }
@@ -140,10 +193,6 @@ HERO / CARROSSEL DE BANNERS -------------------------------------------------- *
 
 .service-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
 
-.service-card h4 { color: var(--primary-blue); font-size: 1.1rem; margin-bottom: 8px; }
-
-.service-card p { font-size: 0.85rem; color: #555; }
-
 /* -------------------------------------------------- PRODUTOS + VÍDEO -------------------------------------------------- */ 
 .media-products-container { max-width: 1200px; width: 100%; display: flex; align-items: center; justify-content: center; gap: 30px; }
 
@@ -154,6 +203,11 @@ HERO / CARROSSEL DE BANNERS -------------------------------------------------- *
 .products-box { flex: 2; }
 
 .products-box .service-card { text-shadow: none; }
+
+.products-box .service-card h4,
+.products-box .service-card p {
+  color: #ffffff;
+}
 
 .staff-card-wrap { display: flex; justify-content: center; align-items: center; width: 100%; margin-bottom: 15px; }
 
