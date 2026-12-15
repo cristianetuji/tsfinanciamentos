@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO PRINCIPAL -->
+  <title>TS Financiamentos | Financiamento de Veículos e Imóveis em Santo André</title>
+  <meta name="description" content="Financiamento e refinanciamento de carros, motos, utilitários, caminhões, implementos rodoviários e imóveis com as melhores taxas. Correspondente autorizado Banco Daycoval na Avenida Martim Francisco, 403, sala 04, Vila Alto de Santo André, Santo André - SP, e atendimento online para todo o Brasil.">
+  <meta name="keywords" content="financiamento de veículos, refinanciamento, financiamento de caminhões, implementos rodoviários, crédito imobiliário, Tati Soares, Banco Daycoval, Santo André, Vila Alto, Avenida Martim Francisco">
+  <meta name="robots" content="index, follow">
+
+  <!-- OPEN GRAPH (Prévia ao compartilhar link no WhatsApp / Redes Sociais) -->
+  <meta property="og:title" content="TS Financiamentos | Soluções em Crédito">
+  <meta property="og:description" content="Solicite uma simulação personalizada para carros, motos, utilitários, caminhões, implementos e imóveis.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- ESTILOS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- BOTÕES FLUTUANTES -->
+  <aside class="floating-buttons-wrapper" aria-label="Atalhos de navegação e atendimento">
+    <a href="#home" id="scrollTopBtn" class="scroll-top-btn" aria-label="Voltar ao Início">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+      </svg>
+    </a>
+
+    <div class="whatsapp-trigger-area">
+      <a href="https://wa.me/551144552973?text=Olá,%20Tati!%20Gostaria%20de%20simular%20um%20financiamento!"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="whatsapp-avatar-btn"
+         aria-label="Falar com Tati Soares no WhatsApp">
+        <img src="img/TatiSoares_WhatsUp_Custom.jpeg" alt="Tati Soares - Atendimento WhatsApp" class="whatsapp-avatar-img">
+      </a>
+    </div>
+  </aside>
+
+  <!-- NAVEGAÇÃO PRINCIPAL -->
+  <header>
+    <nav id="navbar" class="navbar" aria-label="Menu principal">
+      <div class="nav-container">
+        <ul class="nav-links" id="navLinks">
+          <li class="nav-left"><a href="#home" class="nav-home"><i class="fa-solid fa-house nav-icon" aria-hidden="true"></i> <span class="nav-text">Home</span></a></li>
+          <li class="nav-left"><a href="#sobre">Sobre</a></li>
+          <li class="nav-left"><a href="#mission">Missão</a></li>
+          <li class="nav-left"><a href="#vision">Visão</a></li>
+
+          <li class="nav-right"><a href="#values">Valores</a></li>
+          <li class="nav-right"><a href="#servicos">Produtos</a></li>
+          <li class="nav-right"><a href="#staff">Staff</a></li>
+          <li class="nav-right"><a href="#contato">Contato</a></li>
+        </ul>
+
+        <div class="logo-badge" id="menuToggle" role="button" aria-label="Abrir Menu">
+          <a href="#home" aria-label="Página inicial TS Financiamentos">
+            <img src="img/TS_logo_simple_transparent.png" alt="Logo TS Financiamentos" class="logo-img">
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO / CARROSSEL INICIAL
+         Sequência: assinatura, todos, carro, moto, utilitário, caminhão, implementos, casa -->
+    <section id="home" class="snap-section hero-section" aria-label="Destaques de Financiamento">
+      <div class="swiper heroSwiper">
+        <div class="swiper-wrapper">
+
+          <!-- Slide 1: Assinatura -->
+          <div class="swiper-slide" style="background-image: url('img/banner_assinatura.jpeg');"></div>
+
+          <!-- Slide 2: Todos os Produtos (com bandeira) -->
+          <div class="swiper-slide" style="background-image: linear-gradient(to top, rgba(6, 20, 40, 0.78) 0%, rgba(6, 20, 40, 0) 45%), url('img/banner_todos.jpeg');">
+            <div class="hero-container">
+              <h1>CRÉDITO SOB MEDIDA PARA <span>SUA CONQUISTA</span></h1>
+              <p>Financiamento e refinanciamento de veículos leves, pesados e imóveis.</p>
+              <button type="button" class="btn-simular-banner" onclick="abrirModalSimulacao('Geral')">SIMULAR AGORA</button>
+            </div>
+          </div>
+
+          <!-- Slide 3: Carros -->
+          <div class="swiper-slide" style="background-image: linear-gradient(to top, rgba(6, 20, 40, 0.78) 0%, rgba(6, 20, 40, 0) 45%), url('img/banner_carros.jpeg');">
+            <div class="hero-container">
+              <h1>FINANCIAMENTO <br>DE <span>CARROS</span></h1>
+              <p>Adquira seu carro novo ou seminovo com agilidade e transparência.</p>
+              <button type="button" class="btn-simular-banner" onclick="abrirModalSimulacao('Carros')">SIMULAR AGORA</button>
+            </div>
+          </div>
+
+          <!-- Slide 4: Motos -->
+          <div class="swiper-slide" style="background-image: linear-gradient(to top, rgba(6, 20, 40, 0.78) 0%, rgba(6, 20, 40, 0) 45%), url('img/banner_moto.jpeg');">
+            <div class="hero-container">
+              <h1>FINANCIAMENTO <br>DE <span>MOTOS</span></h1>
+              <p>Planos acessíveis com aprovação rápida para você rodar tranquilo.</p>
+              <button type="button" class="btn-simular-banner" onclick="abrirModalSimulacao('Motos')">SIMULAR AGORA</button>
+            </div>
+          </div>
+
+          <!-- Slide 5: Utilitários -->
+          <div class="swiper-slide" style="background-image: linear-gradient(to top, rgba(6, 20, 40, 0.78) 0%, rgba(6, 20, 40, 0) 45%), url('img/banner_utilitarios.jpeg');">
+            <div class="hero-container">
+              <h1>FINANCIAMENTO <br>DE <span>UTILITÁRIOS</span></h1>
+              <p>Vans e utilitários para impulsionar a produtividade do seu negócio.</p>
+              <button type="button" class="btn-simular-banner" onclick="abrirModalSimulacao('Utilitários')">SIMULAR AGORA</button>
+            </div>
+          </div>
+
+          <!-- Slide 6: Caminhões -->
+          <div class="swiper-slide" style="background-image: linear-gradient(to top, rgba(6, 20, 40, 0.78) 0%, rgba(6, 20, 40, 0) 45%), url('img/banner_caminhao.jpeg');">
+            <div class="hero-container">
+              <h1>FINANCIAMENTO <br>DE <span>CAMINHÕES</span></h1>
+              <p>Força e renovação de frota com as melhores condições do mercado.</p>
+              <button type="button" class="btn-simular-banner" onclick="abrirModalSimulacao('Caminhões')">SIMULAR AGORA</button>
+            </div>
+          </div>
+
+          <!-- Slide 7: Implementos Rodoviários -->
+          <div class="swiper-slide" style="background-image: linear-gradient(to top, rgba(6, 20, 40, 0.78) 0%, rgba(6, 20, 40, 0) 45%), url('img/banner_truck.jpeg');">
+            <div class="hero-container">
+              <h1>IMPLEMENTOS <br><span>RODOVIÁRIOS</span></h1>
+              <p>Condições especiais para ampliar a capacidade da sua frota.</p>
+              <button type="button" class="btn-simular-banner" onclick="abrirModalSimulacao('Implementos Rodoviários')">SIMULAR AGORA</button>
+            </div>
+          </div>
+
+          <!-- Slide 8: Casa / Imóveis -->
+          <div class="swiper-slide" style="background-image: linear-gradient(to top, rgba(6, 20, 40, 0.78) 0%, rgba(6, 20, 40, 0) 45%), url('img/banner_casa.jpeg');">
+            <div class="hero-container">
+              <h1>FINANCIAMENTO <br>DE <span>IMÓVEIS</span></h1>
+              <p>Crédito imobiliário com taxas competitivas e atendimento personalizado.</p>
+              <button type="button" class="btn-simular-banner" onclick="abrirModalSimulacao('Imóveis')">SIMULAR AGORA</button>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <!-- 2. SOBRE & SIMULAÇÃO -->
+    <section id="sobre" class="snap-section" aria-labelledby="sobre-titulo">
+      <div class="main-section-container">
+        <article class="about-box">
+          <h2 id="sobre-titulo">Financiamentos Tati Soares</h2>
+          <p>Com atendimento focado na transparência e agilidade, oferecemos as melhores soluções do mercado para aquisição e refinanciamento de veículos leves, pesados e soluções imobiliárias.</p>
+          <p>Como correspondente autorizado do <strong>Banco Daycoval</strong>, garantimos taxas competitivas e suporte do início ao fim do seu processo de crédito.</p>
+          <p><strong>Atendimento presencial:</strong> Avenida Martim Francisco, 403, sala 04 — CEP 09230-700, Vila Alto de Santo André, Santo André - SP, ou online para todo o Brasil.</p>
+        </article>
+
+        <aside class="simulador-box" aria-label="Solicitação de simulação">
+          <h3>Simulação Personalizada</h3>
+          <p>Nossa equipe analisa o seu perfil junto aos nossos bancos parceiros e envia um comparativo com as melhores condições por e-mail ou WhatsApp.</p>
+          <button type="button" class="btn-calc" onclick="abrirModalSimulacao('Geral')">
+            Faça uma simulação de crédito aqui!
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. MISSÃO -->
+    <section id="mission" class="snap-section" aria-labelledby="missao-titulo" style="background-color: var(--light-bg);">
+      <div class="services-container">
+        <h2 id="missao-titulo" class="section-title">Missão</h2>
+        <p class="section-subtitle" style="font-size: 1.3rem; color: #222;">Transformar planos em conquistas, tornando o crédito mais simples, acessível e seguro para pessoas e empresas.</p>
+      </div>
+    </section>
+
+    <!-- 4. VISÃO -->
+    <section id="vision" class="snap-section" aria-labelledby="visao-titulo">
+      <div class="services-container">
+        <h2 id="visao-titulo" class="section-title">Visão</h2>
+        <p class="section-subtitle" style="font-size: 1.3rem; color: #222;">Ser a financeira que mais aproxima pessoas e negócios de suas próximas conquistas, reconhecida pela confiança, agilidade e parceria.</p>
+      </div>
+    </section>
+
+    <!-- 5. VALORES (Grid 3x2 no desktop) -->
+    <section id="values" class="snap-section" aria-labelledby="valores-titulo" style="background-color: var(--light-bg);">
+      <div class="services-container">
+        <h2 id="valores-titulo" class="section-title">Valores</h2>
+        <div class="services-grid-3">
+          <article class="service-card">
+            <h4>1. Clientes no centro</h4>
+            <p>Entendemos necessidades reais para oferecer soluções adequadas.</p>
+          </article>
+          <article class="service-card">
+            <h4>2. Confiança sempre</h4>
+            <p>Construímos relações transparentes, responsáveis e duradouras.</p>
+          </article>
+          <article class="service-card">
+            <h4>3. Simplicidade</h4>
+            <p>Tornamos o crédito mais fácil de entender e contratar.</p>
+          </article>
+          <article class="service-card">
+            <h4>4. Agilidade</h4>
+            <p>Buscamos respostas e soluções rápidas para o seu tempo.</p>
+          </article>
+          <article class="service-card">
+            <h4>5. Responsabilidade</h4>
+            <p>Oferecemos créditos conscientes e sustentáveis.</p>
+          </article>
+          <article class="service-card">
+            <h4>6. Parceria</h4>
+            <p>Estar ao lado do cliente durante toda a sua jornada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PRODUTOS + VÍDEO (Grid 2x3 no desktop) -->
+    <section id="servicos" class="snap-section" aria-labelledby="produtos-titulo">
+      <div class="media-products-container">
+        <div class="media-box">
+          <video controls aria-label="Vídeo institucional TS Financiamentos">
+            <source src="img/video_promocional_2.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="products-box services-container">
+          <h2 id="produtos-titulo" class="section-title">Produtos</h2>
+          <p class="section-subtitle">Soluções sob medida para o seu perfil</p>
+
+          <div class="services-grid-3">
+            <article class="service-card carros">
+              <h4>Carros</h4>
+              <p>Condições facilitadas para novos e seminovos.</p>
+            </article>
+            <article class="service-card motos">
+              <h4>Motos</h4>
+              <p>Planos acessíveis com aprovação rápida.</p>
+            </article>
+            <article class="service-card casas">
+              <h4>Casas</h4>
+              <p>O sonho do imóvel próprio com parcelas no valor de um aluguel.</p>
+            </article>
+            <article class="service-card vans">
+              <h4>Utilitários</h4>
+              <p>O veículo ideal para o ritmo da sua empresa.</p>
+            </article>
+            <article class="service-card cavalos">
+              <h4>Caminhões</h4>
+              <p>Força e rentabilidade para rodar mais longe.</p>
+            </article>
+            <article class="service-card trucks">
+              <h4>Implementos Rodoviários</h4>
+              <p>Mais capacidade de carga para sua operação.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. STAFF (4 integrantes: 2 em cima e 2 embaixo) -->
+    <section id="staff" class="snap-section" aria-labelledby="staff-titulo" style="background-color: var(--light-bg);">
+      <div class="services-container">
+        <h2 id="staff-titulo" class="section-title">Nossa Equipe</h2>
+        <p class="section-subtitle">Especialistas prontos para te atender</p>
+
+        <div class="services-grid-2">
+          <article class="service-card">
+            <div class="staff-card-wrap">
+              <div class="staff"><img src="img/Tatiane.jpeg" alt="Tatiane - Especialista TS Financiamentos"></div>
+            </div>
+            <h3 style="text-align: center;">Tatiane</h3>
+          </article>
+
+          <article class="service-card">
+            <div class="staff-card-wrap">
+              <div class="staff"><img src="img/Alyne.jpeg" alt="Alyne - Especialista TS Financiamentos"></div>
+            </div>
+            <h3 style="text-align: center;">Alyne</h3>
+          </article>
+
+          <article class="service-card">
+            <div class="staff-card-wrap">
+              <div class="staff"><img src="img/LuizGuilherme.jpeg" alt="Luiz Guilherme - Especialista TS Financiamentos"></div>
+            </div>
+            <h3 style="text-align: center;">Luiz</h3>
+          </article>
+
+          <article class="service-card">
+            <div class="staff-card-wrap">
+              <div class="staff"><img src="img/Bruna.jpeg" alt="Bruna - Especialista TS Financiamentos"></div>
+            </div>
+            <h3 style="text-align: center;">Bruna</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL OCULTO DE SIMULAÇÃO -->
+  <div id="modalSimulacao" class="modal-overlay" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+      <button type="button" class="modal-close" onclick="fecharModalSimulacao()" aria-label="Fechar janela">&times;</button>
+      <h3 id="modalTitulo">Solicitar Simulação</h3>
+      <p class="modal-subtitle">
+        Nossa equipe vai comparar as melhores taxas entre nossos parceiros e enviar o comparativo por <strong>e-mail ou WhatsApp</strong>.
+      </p>
+
+      <form id="leadSimulacaoForm">
+        <div class="form-group">
+          <label for="simCategoria">Categoria de interesse</label>
+          <select id="simCategoria" name="categoria">
+            <option value="Carros">Carros</option>
+            <option value="Motos">Motos</option>
+            <option value="Utilitários">Utilitários</option>
+            <option value="Caminhões">Caminhões</option>
+            <option value="Implementos Rodoviários">Implementos Rodoviários</option>
+            <option value="Imóveis">Imóveis</option>
+            <option value="Geral">Outro / Geral</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="simNome">Nome completo *</label>
+          <input type="text" id="simNome" name="nome" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="simCpf">CPF *</label>
+            <input type="text" id="simCpf" name="cpf" maxlength="14" placeholder="000.000.000-00" required>
+            <small id="cpfErro" class="field-error">CPF inválido. Verifique os números digitados.</small>
+          </div>
+          <div class="form-group">
+            <label for="simNascimento">Data de nascimento *</label>
+            <input type="date" id="simNascimento" name="nascimento" required>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="simCelular">Celular / WhatsApp *</label>
+            <input type="tel" id="simCelular" name="celular" maxlength="15" placeholder="(11) 99999-9999" required>
+          </div>
+          <div class="form-group">
+            <label for="simEmail">E-mail *</label>
+            <input type="email" id="simEmail" name="email" placeholder="seuemail@exemplo.com" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="simRenda">Renda mensal (R$) *</label>
+          <input type="number" id="simRenda" name="renda" min="0" step="100" placeholder="Ex: 5000" required>
+        </div>
+
+        <div id="grupoVeiculo" class="form-grid-2">
+          <div class="form-group">
+            <label for="simModelo">Modelo do veículo *</label>
+            <input type="text" id="simModelo" name="modelo" placeholder="Ex: Corolla XEi / Volvo FH" required>
+          </div>
+          <div class="form-group">
+            <label for="simAno">Ano do veículo *</label>
+            <input type="number" id="simAno" name="ano" min="1980" max="2027" placeholder="Ex: 2022" required>
+          </div>
+        </div>
+
+        <div id="grupoImplemento" class="form-group" style="display: none;">
+          <label for="simPlaca">Placa do caminhão (no nome do beneficiário) *</label>
+          <input type="text" id="simPlaca" name="placa" maxlength="8" placeholder="ABC-1D23">
+          <small class="field-hint">Obrigatório: o banco não financia implementos para quem não possui caminhão no nome.</small>
+        </div>
+
+        <div id="grupoImovel" class="form-group" style="display: none;">
+          <label>Capa do IPTU do imóvel *</label>
+          <label for="simIptu" class="btn-upload-iptu">📎 Selecionar imagem da capa do IPTU</label>
+          <input type="file" id="simIptu" name="iptu" accept="image/*,.pdf" hidden>
+          <small id="iptuNomeArquivo" class="field-hint">Nenhum arquivo selecionado. Ao abrir o WhatsApp, anexe esta imagem na conversa.</small>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="simValorBem">Valor do bem (R$) *</label>
+            <input type="number" id="simValorBem" name="valor_bem" min="1" step="0.01" placeholder="Ex: 60000" required>
+          </div>
+          <div class="form-group">
+            <label for="simEntrada">Valor da entrada (R$) *</label>
+            <input type="number" id="simEntrada" name="entrada" min="0" step="0.01" value="0" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="simFinanciado">Valor a ser financiado (calculado)</label>
+          <input type="text" id="simFinanciado" name="valor_financiado" value="R$ 0,00" readonly>
+        </div>
+
+        <button type="submit" class="btn-submit-form">Enviar para Simulação no WhatsApp</button>
+
+        <div id="formFeedback" class="form-feedback">
+          Dados prontos! Caso tenha selecionado a capa do IPTU, lembre-se de anexar a imagem na conversa do WhatsApp que acabou de abrir.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer id="contato" class="snap-section" style="background-color: var(--primary-blue);">
+    <div>
+      <iframe
+        title="Mapa de localização TS Financiamentos — Avenida Martim Francisco, 403, Santo André"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.2317980697862!2d-46.5141719!3d-23.6318684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce681d1b86b3cb%3A0x27e89a870eb81c26!2sAv.%20Martim%20Francisco%2C%20403%20-%20Vila%20Alto%2C%20Santo%20Andr%C3%A9%20-%20SP%2C%2009230-701%2C%20Brazil!5e0!3m2!1sen!2sjp!4v1791986461545!5m2!1sen!2sjp"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin">
+      </iframe>
+    </div>
+
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>TATI SOARES</h4>
+        <p>Financiamentos e Refinanciamentos de Veículos Leves e Pesados.</p>
+        <p>Correspondente Autorizado Banco Daycoval.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Atendimento</h4>
+        <p>WhatsApp: (11) 4455-2973</p>
+        <address style="font-style: normal; color: #dddddd; font-size: 0.9rem; line-height: 1.5;">
+          Localização: Avenida Martim Francisco, 403, sala 04 — CEP 09230-700, Vila Alto de Santo André, Santo André - SP
+        </address>
+      </div>
+      <div class="footer-col">
+        <h4>Horário de Funcionamento</h4>
+        <p>Segunda a Sexta: 09h às 18h</p>
+        <p>Sábado: 09h às 13h</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Financiamentos Tati Soares. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS EXTERNOS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
+
