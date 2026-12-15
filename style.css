@@ -152,6 +152,8 @@ HERO / CARROSSEL DE BANNERS -------------------------------------------------- *
 
 .products-box { flex: 2; }
 
+.products-box .service-card { text-shadow: none; }
+
 .staff-card-wrap { display: flex; justify-content: center; align-items: center; width: 100%; margin-bottom: 15px; }
 
 .staff { border-radius: 50%; overflow: hidden; width: 160px; height: 160px; border: 4px solid #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.15); margin: 0 auto; display: flex; align-items: center; justify-content: center; }
