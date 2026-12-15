@@ -29,6 +29,13 @@ window.addEventListener('scroll', () => {
   }
 });
 
+const hamburgerBtn = document.getElementById('hamburgerBtn');
+if (hamburgerBtn && navLinks) {
+  hamburgerBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+}
+
 // Ajuste dinâmico do espaço ao redor do logo central
 function ajustarEspacoLogo() {
   const leftItems = document.querySelectorAll('.nav-links li.nav-left');
