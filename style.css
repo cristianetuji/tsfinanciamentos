@@ -836,6 +836,33 @@ footer#contato iframe {
     display: flex;
   }
 
+   .hamburger-btn {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    justify-content: flex-end;
+    min-height: 44px;
+  }
+
+  .hamburger-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: var(--primary-blue);
+    cursor: pointer;
+    padding: 6px;
+    z-index: 20;
+  }
+
+  .nav-links {
+    top: 100%;
+    padding: 32px 0 20px 0;
+  }
+}
   .main-section-container,
   .media-products-container,
   .services-grid-3,
@@ -870,4 +897,47 @@ footer#contato iframe {
     grid-template-columns: 1fr;
   }
 }
-📱 Depois de subir para o GitHub Pages, quer revisar se algum detalhe do menu ou do carrossel precisa de ajuste no celular?
+@media (max-width: 768px) {
+  #sobre {
+    height: auto;
+    min-height: auto;
+    padding: 110px 16px 40px 16px;
+  }
+
+  .main-section-container {
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .about-box,
+  .simulador-box {
+    width: 100%;
+    min-width: 0;
+    padding: 20px 16px;
+    overflow-wrap: break-word;
+  }
+
+  .about-box h2 {
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+
+  .simulador-box h3 {
+    font-size: 1.15rem;
+  }
+
+  .about-box p,
+  .simulador-box p {
+    font-size: 0.85rem;
+    text-align: left;
+  }
+
+  .btn-calc {
+    padding: 14px 16px;
+    font-size: 0.85rem;
+    white-space: normal;
+  }
+}
+
