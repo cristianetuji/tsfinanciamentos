@@ -36,32 +36,6 @@ if (hamburgerBtn && navLinks) {
   });
 }
 
-// Ajuste dinâmico do espaço ao redor do logo central
-function ajustarEspacoLogo() {
-  const leftItems = document.querySelectorAll('.nav-links li.nav-left');
-  const rightItems = document.querySelectorAll('.nav-links li.nav-right');
-  const logoBadge = document.querySelector('.logo-badge');
-
-  document.querySelectorAll('.nav-links li').forEach((li) => {
-    li.style.paddingRight = '';
-    li.style.paddingLeft = '';
-  });
-
-  if (window.innerWidth > 768 && logoBadge) {
-    const badgeWidth = logoBadge.offsetWidth;
-    const espacamento = (badgeWidth / 2) + 20;
-
-    const lastLeft = leftItems.length > 0 ? leftItems.item(leftItems.length - 1) : null;
-    const firstRight = rightItems.length > 0 ? rightItems.item(0) : null;
-
-    if (lastLeft) lastLeft.style.paddingRight = `${espacamento}px`;
-    if (firstRight) firstRight.style.paddingLeft = `${espacamento}px`;
-  }
-}
-
-window.addEventListener('load', ajustarEspacoLogo);
-window.addEventListener('resize', ajustarEspacoLogo);
-
 // Menu mobile
 if (menuToggle && navLinks) {
   menuToggle.addEventListener('click', (e) => {
