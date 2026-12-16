@@ -188,6 +188,14 @@ body {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
+@media (min-width: 769px) {
+   .nav-links li:nth-child(4) {
+      margin-right: 75px; 
+   } 
+   .nav-links li:nth-child(5) {
+      margin-left: 75px; 
+   } 
+}
 /* ==================================================
    2. BOTÕES FLUTUANTES (VOLTAR AO TOPO E WHATSAPP)
 ================================================== */
