@@ -441,7 +441,7 @@ body {
   max-width: 1200px;
   width: 100%;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   gap: 30px;
 }
@@ -454,6 +454,7 @@ body {
 }
 
 .media-box video {
+   display: block;
   width: 100%;
   height: auto;
   max-height: 70vh;
@@ -926,21 +927,4 @@ footer#contato iframe {
     width: 42px;
     height: 42px;
   }
-}
-
-@media (max-width: 600px) {
-  .form-grid-2 {
-    grid-template-columns: 1fr;
-  }
-}
-.media-products-container { 
-   align-items: flex-end; 
-} 
-.media-box video { 
-   display: block; 
-} 
-@media (max-width: 768px) { 
-   .media-products-container { 
-      align-items: center; 
-   } 
 }
