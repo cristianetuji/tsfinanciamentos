@@ -800,6 +800,10 @@ footer#contato iframe {
   color: #aaaaaa;
 }
 
+.hamburger-btn {
+  display: none;
+}
+
 /* ==================================================
    10. RESPONSIVIDADE (MOBILE E TABLET)
 ================================================== */
@@ -819,28 +823,6 @@ footer#contato iframe {
     cursor: pointer;
   }
 
-  .nav-links {
-    display: none;
-    flex-direction: column;
-    position: absolute;
-    top: 70px;
-    left: 0;
-    width: 100%;
-    background-color: #ffffff;
-    padding: 20px 0;
-    gap: 15px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-
-   .hamburger-btn {
-  display: none;
-}
-
-@media (max-width: 768px) {
   .nav-container {
     justify-content: flex-start;
     min-height: 44px;
@@ -859,10 +841,22 @@ footer#contato iframe {
   }
 
   .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
     top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
     padding: 32px 0 20px 0;
+    gap: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
   }
-}
+
+  .nav-links.active {
+    display: flex;
+  }
+
   .main-section-container,
   .media-products-container,
   .services-grid-3,
@@ -872,32 +866,6 @@ footer#contato iframe {
     grid-template-columns: 1fr;
   }
 
-  .media-box video {
-    max-height: 40vh;
-  }
-
-  .floating-buttons-wrapper {
-    bottom: 15px;
-    right: 15px;
-  }
-
-  .whatsapp-trigger-area {
-    width: 70px;
-    height: 70px;
-  }
-
-  .scroll-top-btn {
-    width: 42px;
-    height: 42px;
-  }
-}
-
-@media (max-width: 600px) {
-  .form-grid-2 {
-    grid-template-columns: 1fr;
-  }
-}
-@media (max-width: 768px) {
   #sobre {
     height: auto;
     min-height: auto;
@@ -938,6 +906,31 @@ footer#contato iframe {
     padding: 14px 16px;
     font-size: 0.85rem;
     white-space: normal;
+  }
+
+  .media-box video {
+    max-height: 40vh;
+  }
+
+  .floating-buttons-wrapper {
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .whatsapp-trigger-area {
+    width: 70px;
+    height: 70px;
+  }
+
+  .scroll-top-btn {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-grid-2 {
+    grid-template-columns: 1fr;
   }
 }
 
