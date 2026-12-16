@@ -933,4 +933,14 @@ footer#contato iframe {
     grid-template-columns: 1fr;
   }
 }
-
+.media-products-container { 
+   align-items: flex-end; 
+} 
+.media-box video { 
+   display: block; 
+} 
+@media (max-width: 768px) { 
+   .media-products-container { 
+      align-items: center; 
+   } 
+}
